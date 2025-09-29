@@ -1,0 +1,1 @@
+SELECT NULL NOT IN (1,2,3);

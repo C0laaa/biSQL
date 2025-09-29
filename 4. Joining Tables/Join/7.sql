@@ -1,0 +1,1 @@
+SELECT m.member_id, m.name AS member,  c.name AS committee FROM members m CROSS JOIN committees c;

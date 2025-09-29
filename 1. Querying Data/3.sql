@@ -1,0 +1,1 @@
+SELECT employeeNumber,lastName,extension,officeCode,reportsTo,jobTitle FROM employees;

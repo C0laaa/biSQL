@@ -1,0 +1,1 @@
+SELECT  firstname, lastName, jobtitle FROM employees WHERE jobtitle = 'Sales Rep';

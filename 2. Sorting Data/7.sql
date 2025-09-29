@@ -1,0 +1,1 @@
+SELECT FIELD('B', 'A','B','C');

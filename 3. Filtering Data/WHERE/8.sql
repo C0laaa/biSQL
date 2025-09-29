@@ -1,0 +1,1 @@
+SELECT lastname,  officeCode FROM employees WHERE officecode > 5;

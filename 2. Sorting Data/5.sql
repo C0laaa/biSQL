@@ -1,0 +1,1 @@
+SELECT orderNumber, orderlinenumber, quantityOrdered * priceEach AS subtotal FROM orderdetails ORDER BY subtotal DESC;

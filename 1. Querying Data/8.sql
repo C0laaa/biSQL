@@ -1,0 +1,1 @@
+SELECT CONCAT('Jane',' ','Doe') AS 'Full name';

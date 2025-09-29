@@ -1,0 +1,1 @@
+SELECT orderNumber `Order no.`, SUM(priceEach * quantityOrdered) Total FROM orderdetails GROUP BY `Order no.` HAVING total > 60000;
